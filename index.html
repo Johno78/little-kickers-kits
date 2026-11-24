@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Little Kickers Football Kits</title>
-<meta name="description" content="Replica football kits — order through Little Kickers Football Kits.">
+<meta name="description" content="Made-to-order football kits — Little Kickers Football Kits, Isle of Man.">
 <meta name="theme-color" content="#163B2D">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -298,51 +298,177 @@
     padding:9px 14px;font-weight:700;font-size:.85rem;
   }
   .install-banner .dismiss{background:transparent;color:#B9C4BD;border:none;font-size:1.1rem;padding:0 6px;}
+
+  /* ===== shop restyle ===== */
+  body{background:#fff;}
+  section{padding:48px 0;}
+  .site-header{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line);}
+  .top-strip{background:var(--pitch-dark);color:var(--chalk);text-align:center;font-size:.72rem;font-weight:700;letter-spacing:.4px;padding:7px 12px;}
+  .site-header .nav{display:flex;align-items:center;gap:6px;padding:6px 12px;max-width:1240px;}
+  .brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--pitch-dark);font-family:'Archivo Black','Inter',sans-serif;font-size:1rem;line-height:1.05;margin-right:auto;}
+  .brand img{width:38px;height:38px;object-fit:contain;}
+  .brand small{display:block;font-family:'Inter';font-weight:600;font-size:.68rem;color:#6B786F;letter-spacing:.3px;}
+  .site-header .nav-links{display:none;margin:0 auto;gap:4px 22px;font-size:.9rem;font-weight:600;max-width:none;flex-wrap:nowrap;}
+  .site-header .nav-links a{text-decoration:none;padding:10px 2px;border-bottom:2px solid transparent;}
+  .site-header .nav-links a:hover{border-color:var(--amber);}
+  @media(min-width:900px){.site-header .nav-links{display:flex;}.icon-btn.menu-btn{display:none;}.brand{margin-right:0;}}
+  .nav-icons{display:flex;gap:2px;}
+  .icon-btn{background:none;border:none;color:var(--ink);width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;position:relative;border-radius:50%;font-size:1.1rem;}
+  .icon-btn:hover{background:#f1efe7;}
+  .badge-count{position:absolute;top:4px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#D62828;color:#fff;font-size:.68rem;font-weight:800;display:none;align-items:center;justify-content:center;padding:0 4px;}
+  .menu-overlay,.drawer-overlay{position:fixed;inset:0;background:rgba(14,32,25,.55);z-index:90;display:none;}
+  .menu-overlay.show,.drawer-overlay.show{display:block;}
+  .menu-drawer{position:fixed;top:0;left:0;bottom:0;width:min(300px,86vw);background:#fff;z-index:95;transform:translateX(-100%);transition:transform .25s;padding:6px 0;overflow:auto;}
+  .menu-drawer.open{transform:none;}
+  .menu-drawer a{display:block;padding:15px 20px;border-bottom:1px solid #eee;text-decoration:none;font-weight:600;}
+  .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 8px 20px;border-bottom:1px solid #eee;font-size:1.05rem;}
+
+  .banner{position:relative;background:linear-gradient(180deg,var(--pitch-dark),var(--pitch-mid));color:var(--chalk);overflow:hidden;}
+  .slides{position:relative;}
+  .slide{display:none;align-items:center;gap:20px;max-width:1120px;margin:0 auto;padding:34px 24px 46px;position:relative;}
+  .slide.active{display:flex;animation:fade .5s;}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  .slide-logo{position:absolute;right:-20px;top:50%;transform:translateY(-50%);width:260px;height:260px;object-fit:contain;opacity:.13;pointer-events:none;}
+  .slide-text{position:relative;z-index:2;max-width:560px;}
+  .slide .kicker{display:block;font-size:.78rem;font-weight:700;color:var(--amber);margin-bottom:8px;letter-spacing:.5px;}
+  .slide h1{font-size:clamp(1.6rem,5vw,2.8rem);}
+  .slide p{margin:10px 0 18px;color:#D7E4DB;font-size:1rem;}
+  .dots{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:8px;z-index:3;}
+  .dots button{width:9px;height:9px;border-radius:50%;border:none;background:rgba(245,241,230,.4);padding:0;cursor:pointer;}
+  .dots button.on{background:var(--amber);}
+
+  #kits{background:#fff;padding-top:28px;}
+  #kits .section-head{margin-bottom:18px;}
+  #kits .section-head h2{font-size:clamp(1.5rem,3vw,2rem);}
+  .search-row{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:0 16px;max-width:520px;background:#fff;}
+  .search-row:focus-within{border-color:var(--pitch-mid);}
+  .search-row svg{flex:none;color:#6B786F;}
+  .search-row input{flex:1;border:none;outline:none;padding:13px 0;font-family:'Inter';font-size:1rem;background:transparent;min-width:0;}
+  .league-nav{flex-wrap:nowrap;overflow-x:auto;gap:0;margin:18px 0 22px;border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .league-nav::-webkit-scrollbar{display:none;}
+  .league-nav a{flex:none;border:none;border-radius:0;background:none;padding:12px 16px;font-size:.92rem;font-weight:700;color:#6B786F;border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap;}
+  .league-nav a:hover{color:var(--ink);border-color:transparent;}
+  .league-nav a.active{color:var(--ink);border-bottom-color:var(--amber);}
+  .no-match{color:#6B786F;padding:20px 0;}
+  .league-panel{border:none;padding:0;background:none;}
+  .league-block{margin-bottom:0;}
+  .league-heading{border-bottom:none;padding-bottom:0;font-size:1.2rem;}
+  .grid{grid-template-columns:repeat(2,1fr);gap:22px 12px;}
+  @media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr);gap:28px 18px;}}
+  @media(min-width:960px){.grid{grid-template-columns:repeat(4,1fr);}}
+  .kit-card{border:none;border-radius:0;background:#fff;overflow:visible;}
+  .kit-shirt{border-radius:4px;overflow:hidden;border:1px solid #eee;}
+  .kit-shirt::after{content:'MADE TO ORDER';position:absolute;top:8px;left:8px;background:#D62828;color:#fff;font-size:.62rem;font-weight:800;padding:3px 7px;letter-spacing:.3px;}
+  .kit-card.placeholder .kit-shirt::after{display:none;}
+  .kit-body{padding:10px 2px 0;}
+  .kit-body .name{font-size:.95rem;font-weight:700;}
+  .kit-body .meta{font-size:.78rem;}
+  .kit-body .row{flex-direction:column;align-items:stretch;gap:8px;margin-top:6px;}
+  .kit-body .price{font-size:1.15rem;font-weight:800;}
+  .kit-body .order-link{display:block;text-align:center;background:var(--pitch-dark);color:#fff;border:none;border-radius:4px;padding:10px 8px;font-size:.85rem;}
+  .kit-body .order-link:hover{background:var(--amber-dark);}
+  .team-list{margin-top:26px;}
+
+  .shirt-modal-box{max-height:92vh;overflow:auto;}
+  #sizeGuideModal{z-index:110;}
+  .pm-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px;}
+  .pm-grid .full{grid-column:1/-1;}
+  .pm-grid label,.checkout label{display:block;font-size:.82rem;font-weight:700;margin-bottom:5px;}
+  .pm-grid select,.pm-grid input[type=text],.checkout input,.checkout textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:6px;font-family:'Inter';font-size:.95rem;background:#fff;color:var(--ink);}
+  .checkout input,.checkout textarea{margin-bottom:12px;}
+  .checkout textarea{min-height:70px;resize:vertical;}
+  .qty{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;align-items:stretch;}
+  .qty button{width:38px;background:#f6f4ec;border:none;font-size:1.1rem;cursor:pointer;}
+  .qty input{width:46px;text-align:center;border:none;font-family:'Inter';font-size:.95rem;padding:9px 0;-moz-appearance:textfield;}
+  .qty input::-webkit-outer-spin-button,.qty input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0;}
+  .qty.small button{width:28px;}
+  .qty.small span{min-width:28px;text-align:center;align-self:center;font-weight:700;font-size:.9rem;}
+  .pm-error{color:#D62828;font-weight:700;font-size:.85rem;min-height:1.2em;margin-top:10px;}
+  .add-btn{width:100%;justify-content:center;border-radius:6px;cursor:pointer;border:none;font-family:'Inter';}
+  .size-guide-link{display:inline-block;margin-top:6px;font-size:.8rem;font-weight:600;color:var(--amber-dark);cursor:pointer;text-decoration:underline;}
+
+  .basket{position:fixed;top:0;right:0;bottom:0;width:min(420px,100vw);background:#fff;z-index:95;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column;}
+  .basket.open{transform:none;box-shadow:-8px 0 30px rgba(0,0,0,.18);}
+  .basket-body{overflow:auto;padding:14px 18px 28px;flex:1;}
+  .basket .empty{text-align:center;color:#6B786F;padding:50px 10px;}
+  .b-item{display:grid;grid-template-columns:70px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #eee;}
+  .b-item img{width:70px;height:70px;object-fit:cover;border-radius:4px;border:1px solid #eee;background:#fff;}
+  .b-info span{display:block;font-size:.8rem;color:#6B786F;}
+  .b-ctl{grid-column:1/-1;display:flex;align-items:center;gap:14px;justify-content:space-between;}
+  .link-btn{background:none;border:none;color:var(--amber-dark);text-decoration:underline;cursor:pointer;font-family:'Inter';font-size:.82rem;padding:4px 0;}
+  .total-row{display:flex;justify-content:space-between;font-size:1.1rem;margin:16px 0 4px;}
+  .fine{font-size:.78rem;color:#6B786F;margin:6px 0 14px;}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:120;}
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #apparel,#how{background:#f7f5ee !important;}
+  .order-section{background:#f7f5ee;}
 </style>
 </head>
 <body>
 
-<header>
+<header class="site-header">
+  <div class="top-strip">FREE NAME &amp; NUMBER ON EVERY KIT &nbsp;•&nbsp; KIDS &amp; ADULT KITS £29.50</div>
   <div class="nav">
-    <div class="brand"><img src="logo.png" alt="Little Kickers Football Kits" style="width:34px;height:34px;object-fit:contain;">Little Kickers Football Kits</div>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>
+    <a class="brand" href="#top"><img src="logo.png" alt="Little Kickers Football Kits"><span>Little Kickers <small>Football Kits</small></span></a>
     <nav class="nav-links">
       <a href="#kits">Kits</a>
       <a href="#apparel">Tracksuits &amp; Boots</a>
       <a href="#sports">Other Sports</a>
       <a href="#how">How to order</a>
-      <a href="#order-form">Order form</a>
       <a href="#kit-requests">Request a kit</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="cta" href="#contact">Order now</a>
+    <div class="nav-icons">
+      <button class="icon-btn" id="searchBtn" aria-label="Search teams"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+      <button class="icon-btn" id="basketBtn" aria-label="Open basket"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="badge-count" id="basketCount">0</span></button>
+    </div>
   </div>
 </header>
 
-<div class="hero">
-  <img class="hero-badge" src="logo.png" alt="" style="opacity:.14;">
-  <div class="wrap">
-    <span class="kicker">FREE NAME &amp; NUMBER CUSTOMISATION</span>
-    <h1>Kits for the terraces, not the trophy cabinet.</h1>
-    <p class="lede">Replica football kits at prices that make sense. Order through the page, pay easy, collect or delivered — same friendly service you already know from Facebook.</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="#kits">Browse teams to order</a>
-      <a class="btn btn-ghost" href="#contact">Message us on Facebook</a>
+<div class="menu-overlay" id="menuOverlay"></div>
+<aside class="menu-drawer" id="menuDrawer" aria-hidden="true">
+  <div class="drawer-head"><strong>Menu</strong><button class="icon-btn" id="menuClose" aria-label="Close menu">✕</button></div>
+  <a href="#kits">Shop kits</a>
+  <a href="#apparel">Tracksuits &amp; Boots</a>
+  <a href="#sports">Other Sports</a>
+  <a href="#how">How to order</a>
+  <a href="#kit-requests">Request a kit</a>
+  <a href="#contact">Contact us</a>
+</aside>
+
+<div class="banner" id="top">
+  <div class="slides" id="slides">
+    <div class="slide active">
+      <img class="slide-logo" src="logo.png" alt="">
+      <div class="slide-text"><span class="kicker">FREE NAME &amp; NUMBER</span><h1>Kits for the terraces, not the trophy cabinet.</h1><p>Made-to-order football kits. Kids &amp; adult sizes from £29.50.</p><a class="btn btn-primary" href="#kits">Shop kits</a></div>
+    </div>
+    <div class="slide">
+      <img class="slide-logo" src="logo.png" alt="">
+      <div class="slide-text"><span class="kicker">KIDS &amp; ADULT</span><h1>Shirt, shorts &amp; socks for £29.50.</h1><p>Some adult kits are shirt only — check the kit before you order.</p><a class="btn btn-primary" href="#kits">Browse teams</a></div>
+    </div>
+    <div class="slide">
+      <img class="slide-logo" src="logo.png" alt="">
+      <div class="slide-text"><span class="kicker">ORDER BY EMAIL</span><h1>Fill your basket, send one email.</h1><p>We confirm your order, total and delivery, then you pay by bank transfer.</p><a class="btn btn-primary" href="#how">How it works</a></div>
     </div>
   </div>
+  <div class="dots" id="dots"><button class="on" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button></div>
 </div>
 
-<div class="marquee"><div>MADE TO ORDER &nbsp;•&nbsp; KIDS &amp; ADULT SIZES &nbsp;•&nbsp; FREE NAMES &amp; NUMBERS &nbsp;•&nbsp; MESSAGE TO ORDER &nbsp;•&nbsp; MADE TO ORDER &nbsp;•&nbsp; KIDS &amp; ADULT SIZES &nbsp;•&nbsp; FREE NAMES &amp; NUMBERS &nbsp;•&nbsp; MESSAGE TO ORDER &nbsp;</div></div>
 
 <section id="kits">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">CURRENT RANGE</span>
-      <h2>Teams we can order</h2>
-      <p>Kits are made to order — tap a team name to open the full team sheet — photos, sizes and prices, all on our shared Google Sheet.</p>
-      <p style="margin-top:10px;font-weight:700;color:var(--ink);">Kids kits: £29.50 (shirt, shorts &amp; socks) · Adult kits: £29.50 (shirt, shorts &amp; socks — some are shirt only, check before ordering) · Name &amp; number customisation is FREE</p>
+      <h2>Shop kits</h2>
+      <p>Every kit is made to order. Tap a kit to see all the photos, pick your size and add it to your basket.</p>
+      <p style="margin-top:10px;font-weight:600;font-size:.9rem;color:var(--ink);">Kids kits: £29.50 (shirt, shorts &amp; socks) · Adult kits: £29.50 (shirt, shorts &amp; socks — some are shirt only, check before ordering) · Name &amp; number customisation is FREE</p>
     </div>
 
-    <div class="league-nav">
+    <div class="search-row">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input type="search" id="teamSearch" placeholder="Search for a team (e.g. Arsenal)" autocomplete="off">
+    </div>
+    <div class="league-nav" id="leagueTabs">
       <a href="#pl">Premier League</a>
       <a href="#champ">Championship</a>
       <a href="#ligue1">French League</a>
@@ -366,7 +492,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Arsenal')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -379,7 +505,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Aston Villa')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -392,7 +518,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Bournemouth')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -405,7 +531,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Brentford')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -418,7 +544,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Brighton & Hove Albion')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -431,7 +557,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Chelsea')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -444,7 +570,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Coventry City')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -457,7 +583,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Crystal Palace')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -470,7 +596,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Everton')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -483,7 +609,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Fulham')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -496,7 +622,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Hull City')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -509,7 +635,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Ipswich Town')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -522,7 +648,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Leeds United')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -535,7 +661,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Liverpool')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -548,7 +674,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Manchester City')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -561,7 +687,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Manchester United')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -574,7 +700,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Newcastle United')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -587,7 +713,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Nottingham Forest')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -600,7 +726,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Sunderland')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -613,7 +739,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Tottenham Hotspur')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -635,7 +761,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Birmingham City')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -648,7 +774,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Blackburn Rovers')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -661,7 +787,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Bolton Wanderers')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -674,7 +800,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Bristol City')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -687,7 +813,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Burnley')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -700,7 +826,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Cardiff City')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -713,7 +839,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Charlton Athletic')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -726,7 +852,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Derby County')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -739,7 +865,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Lincoln City')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -752,7 +878,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Middlesbrough')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -765,7 +891,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Millwall')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -778,7 +904,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Norwich City')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -791,7 +917,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Portsmouth')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -804,7 +930,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Preston North End')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -817,7 +943,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Queens Park Rangers')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -830,7 +956,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Sheffield United')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -843,7 +969,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Southampton')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -856,7 +982,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Stoke City')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -869,7 +995,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Swansea City')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -882,7 +1008,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Watford')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -895,7 +1021,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('West Bromwich Albion')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -908,7 +1034,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('West Ham United')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -921,7 +1047,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Wolverhampton Wanderers')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -934,7 +1060,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Wrexham')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -956,7 +1082,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Angers SCO')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -969,7 +1095,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('LOSC Lille')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -982,7 +1108,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Olympique Lyonnais (Lyon)')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -995,7 +1121,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Olympique de Marseille')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1008,7 +1134,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Paris Saint-Germain')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1046,7 +1172,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Atlético Madrid')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1059,7 +1185,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Barcelona')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1072,7 +1198,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Real Madrid')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1114,7 +1240,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('AC Milan')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1127,7 +1253,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('ACF Fiorentina')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1140,7 +1266,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Inter Milan')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1153,7 +1279,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Juventus FC')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1166,7 +1292,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('AS Roma')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1179,7 +1305,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('S.S. Lazio')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1192,7 +1318,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('SSC Napoli')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1237,7 +1363,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Aberdeen')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1250,7 +1376,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Celtic')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1263,7 +1389,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Heart of Midlothian (Hearts)')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1276,7 +1402,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Hibernian')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1289,7 +1415,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Rangers')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1321,7 +1447,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Bayer 04 Leverkusen')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1334,7 +1460,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('FC Bayern Munich')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1347,7 +1473,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Borussia Dortmund')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1360,7 +1486,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('Hamburger SV')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1373,7 +1499,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('RB Leipzig')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1386,7 +1512,7 @@
             <div class="meta">Sizes: Kids 3-13, Adult S-XXL</div>
             <div class="row">
               <span class="price">£29.50</span>
-              <a href="#order-form" class="order-link" onclick="prefillOrder('SV Werder Bremen')">Order →</a>
+              <a href="#" class="order-link">Add to basket</a>
             </div>
           </div>
         </div>
@@ -1467,13 +1593,13 @@
     <div class="steps">
       <div class="step">
         <span class="num">01</span>
-        <h3>Pick your kit</h3>
-        <p>Browse the teams above and note the name, size and any name/number you want added — customisation's free.</p>
+        <h3>Fill your basket</h3>
+        <p>Pick your kit, size and any name &amp; number (free), then add it to your basket. Add as many kits as you like.</p>
       </div>
       <div class="step">
         <span class="num">02</span>
-        <h3>Send a message</h3>
-        <p>Message the Facebook page with your order — we'll confirm it's available to order in and the total cost, including delivery if needed.</p>
+        <h3>Send your order</h3>
+        <p>Open your basket and press send — it opens an email with everything filled in. We'll confirm your order, the total and delivery.</p>
       </div>
       <div class="step">
         <span class="num">03</span>
@@ -1481,80 +1607,6 @@
         <p>Pay by bank transfer, then collect locally or we'll get it posted out to you.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<section id="order-form" class="order-section">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">ORDER BY EMAIL</span>
-      <h2>Prefer to fill in a form?</h2>
-      <p>Fill this in and it'll open your email app with everything filled out ready to send to us — no account or sign-up needed.</p>
-    </div>
-
-    <form class="order-form" id="orderForm">
-      <div>
-        <label for="of-name">Your name</label>
-        <input type="text" id="of-name" name="name" required>
-      </div>
-      <div>
-        <label for="of-email">Your email</label>
-        <input type="email" id="of-email" name="email" required>
-      </div>
-      <div class="full">
-        <label for="of-kit">Kit / team wanted</label>
-        <input type="text" id="of-kit" name="kit" placeholder="e.g. Manchester United" required>
-      </div>
-      <div>
-        <label for="of-kit-type">Which kit?</label>
-        <select id="of-kit-type" name="kitType" required>
-          <option value="">Select one</option>
-          <option value="Home">Home</option>
-          <option value="Away">Away</option>
-          <option value="Third">Third</option>
-          <option value="Group Kit (any)">Group Kit (any)</option>
-        </select>
-      </div>
-      <div>
-        <label for="of-size">Size</label>
-        <select id="of-size" name="size" required>
-          <option value="">Select a size</option>
-          <optgroup label="Kids">
-            <option value="Kids XXS=16 (Age 2-4)">XXS=16 (Age 2–4)</option>
-            <option value="Kids XS=18 (Age 4-5)">XS=18 (Age 4–5)</option>
-            <option value="Kids S=20 (Age 5-6)">S=20 (Age 5–6)</option>
-            <option value="Kids M=22 (Age 7-8)">M=22 (Age 7–8)</option>
-            <option value="Kids L=24 (Age 8-9)">L=24 (Age 8–9)</option>
-            <option value="Kids XL=26 (Age 10-11)">XL=26 (Age 10–11)</option>
-            <option value="Kids XXL=28 (Age 12-13)">XXL=28 (Age 12–13)</option>
-          </optgroup>
-          <optgroup label="Adult">
-            <option value="Adult S">Adult S</option>
-            <option value="Adult M">Adult M</option>
-            <option value="Adult L">Adult L</option>
-            <option value="Adult XL">Adult XL</option>
-            <option value="Adult XXL">Adult XXL</option>
-          </optgroup>
-        </select>
-        <a class="size-guide-link" onclick="openSizeGuide()">📏 Kids size guide</a>
-      </div>
-      <div>
-        <label for="of-qty">Quantity</label>
-        <input type="number" id="of-qty" name="qty" min="1" value="1" required>
-      </div>
-      <div class="full">
-        <label for="of-personalisation">Name &amp; number (optional)</label>
-        <input type="text" id="of-personalisation" name="personalisation" placeholder="e.g. RASHFORD 10">
-      </div>
-      <div class="full">
-        <label for="of-notes">Anything else?</label>
-        <textarea id="of-notes" name="notes" placeholder="Delivery vs collection, extra questions, etc."></textarea>
-      </div>
-      <div class="submit-row">
-        <button type="submit">Send order</button>
-        <span class="order-note">Opens your email app with the order pre-filled — just hit send.</span>
-      </div>
-    </form>
   </div>
 </section>
 
@@ -1609,7 +1661,7 @@
 </section>
 
 <footer>
-  <div class="wrap">&copy; <span id="year"></span> Little Kickers Football Kits. Replica kits sold as fan merchandise.</div>
+  <div class="wrap">&copy; <span id="year"></span> Little Kickers Football Kits. Made-to-order kits, Isle of Man.</div>
 </footer>
 
 <div class="shirt-modal" id="sizeGuideModal">
@@ -1650,20 +1702,71 @@
     <button class="shirt-modal-close" onclick="closeShirtModal()" aria-label="Close">✕</button>
     <h3 id="shirtModalTitle"></h3>
     <div class="shirt-modal-images" id="shirtModalImages"></div>
-    <div style="margin-top:18px;">
-      <label for="shirtModalKitType" style="display:block;font-size:.85rem;font-weight:700;margin-bottom:6px;">Which kit do you want?</label>
-      <select id="shirtModalKitType" style="width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;font-family:'Inter';font-size:.95rem;">
-        <option value="">Select one</option>
-        <option value="Home">Home</option>
-        <option value="Away">Away</option>
-        <option value="Third">Third</option>
-        <option value="Group Kit (any)">Group Kit (any)</option>
-      </select>
+    <div class="pm-grid">
+      <div class="full">
+        <label for="pm-kit">Which kit?</label>
+        <select id="pm-kit"></select>
+      </div>
+      <div>
+        <label for="pm-size">Size</label>
+        <select id="pm-size">
+          <option value="">Select a size</option>
+          <optgroup label="Kids">
+            <option value="Kids XXS=16 (Age 2-4)">XXS=16 (Age 2–4)</option>
+            <option value="Kids XS=18 (Age 4-5)">XS=18 (Age 4–5)</option>
+            <option value="Kids S=20 (Age 5-6)">S=20 (Age 5–6)</option>
+            <option value="Kids M=22 (Age 7-8)">M=22 (Age 7–8)</option>
+            <option value="Kids L=24 (Age 8-9)">L=24 (Age 8–9)</option>
+            <option value="Kids XL=26 (Age 10-11)">XL=26 (Age 10–11)</option>
+            <option value="Kids XXL=28 (Age 12-13)">XXL=28 (Age 12–13)</option>
+          </optgroup>
+          <optgroup label="Adult">
+            <option value="Adult S">Adult S</option>
+            <option value="Adult M">Adult M</option>
+            <option value="Adult L">Adult L</option>
+            <option value="Adult XL">Adult XL</option>
+            <option value="Adult XXL">Adult XXL</option>
+          </optgroup>
+        </select>
+        <a class="size-guide-link" onclick="openSizeGuide()">📏 Kids size guide</a>
+      </div>
+      <div>
+        <label for="pm-qty">Quantity</label>
+        <div class="qty"><button type="button" onclick="pmQty(-1)" aria-label="Less">−</button><input type="number" id="pm-qty" min="1" max="20" value="1"><button type="button" onclick="pmQty(1)" aria-label="More">+</button></div>
+      </div>
+      <div class="full">
+        <label for="pm-pers">Name &amp; number (free, optional)</label>
+        <input type="text" id="pm-pers" placeholder="e.g. RASHFORD 10">
+      </div>
     </div>
-    <a class="size-guide-link" onclick="openSizeGuide()" style="margin-top:10px;">📏 Kids size guide</a>
-    <a href="#order-form" class="btn btn-primary" id="shirtModalOrder" onclick="closeShirtModal()" style="margin-top:18px;display:block;">Order this kit →</a>
+    <div class="pm-error" id="pmError"></div>
+    <button class="btn btn-primary add-btn" id="pmAdd" type="button">Add to basket — £29.50</button>
   </div>
 </div>
+
+<div class="drawer-overlay" id="basketOverlay"></div>
+<aside class="basket" id="basket" aria-hidden="true">
+  <div class="drawer-head"><strong>Your basket</strong><button class="icon-btn" id="basketClose" aria-label="Close basket">✕</button></div>
+  <div class="basket-body">
+    <div id="basketItems"></div>
+    <form id="checkoutForm" class="checkout" style="display:none;">
+      <div class="total-row"><span>Kits total</span><strong id="basketTotal">£0.00</strong></div>
+      <p class="fine">Kit price is £29.50 each. Some adult kits are shirt only — we'll confirm that, plus delivery cost, when we reply. No payment is taken on this site.</p>
+      <label for="co-name">Your name</label>
+      <input type="text" id="co-name" required>
+      <label for="co-email">Your email</label>
+      <input type="email" id="co-email" required>
+      <label for="co-phone">Phone (optional)</label>
+      <input type="tel" id="co-phone">
+      <label for="co-notes">Delivery or collection? Anything else?</label>
+      <textarea id="co-notes" placeholder="e.g. collection from Douglas"></textarea>
+      <button class="btn btn-primary add-btn" type="submit">Send order by email</button>
+      <p class="fine">This opens your email app with the order filled in — just press send. Didn't open? Email <a href="mailto:littlekickersiom@gmail.com">littlekickersiom@gmail.com</a>.</p>
+      <button type="button" class="link-btn" id="clearBasket">Empty basket</button>
+    </form>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
 
 <div class="install-banner" id="installBanner">
   <span>Add this to your home screen for quick access.</span>
@@ -1679,24 +1782,6 @@
   // Order form -> pre-filled email
   // TODO: replace with your real order email address
   const ORDER_EMAIL = 'littlekickersiom@gmail.com';
-
-  document.getElementById('orderForm')?.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const f = e.target;
-    const subject = `Kit order — ${f.kit.value} (${f.kitType.value})`;
-    const body =
-`Name: ${f.name.value}
-Email: ${f.email.value}
-Kit/team: ${f.kit.value}
-Which kit: ${f.kitType.value}
-Size: ${f.size.value}
-Quantity: ${f.qty.value}
-Name & number: ${f.personalisation.value || '—'}
-Notes: ${f.notes.value || '—'}`;
-
-    window.location.href =
-      `mailto:${ORDER_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  });
 
   document.getElementById('requestForm')?.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -1740,14 +1825,109 @@ Notes: ${f.notes.value || '—'}`;
     sessionStorage.setItem('installDismissed', '1');
   });
 
-  function prefillOrder(team, kitType) {
-    const kitInput = document.getElementById('of-kit');
-    if (kitInput) kitInput.value = team;
-    const kitTypeSelect = document.getElementById('of-kit-type');
-    if (kitTypeSelect && kitType) kitTypeSelect.value = kitType;
+  // ---------- basket ----------
+  const PRICE = 29.5;
+  const money = (n) => '£' + n.toFixed(2);
+  let basket = [];
+  try { basket = JSON.parse(localStorage.getItem('lkBasket') || '[]'); if (!Array.isArray(basket)) basket = []; } catch (e) { basket = []; }
+  function saveBasket() { try { localStorage.setItem('lkBasket', JSON.stringify(basket)); } catch (e) {} }
+
+  function toast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('show');
+    clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 2200);
   }
 
+  function renderBasket() {
+    const count = basket.reduce((n, i) => n + i.qty, 0);
+    const badge = document.getElementById('basketCount');
+    badge.textContent = count; badge.style.display = count ? 'flex' : 'none';
+    const box = document.getElementById('basketItems');
+    const form = document.getElementById('checkoutForm');
+    box.innerHTML = '';
+    if (!basket.length) {
+      box.innerHTML = '<p class="empty">Your basket is empty.<br>Pick a team and add a kit.</p>';
+      form.style.display = 'none';
+      return;
+    }
+    basket.forEach((it, idx) => {
+      const row = document.createElement('div');
+      row.className = 'b-item';
+      const img = document.createElement('img'); img.src = it.img || 'logo.png'; img.alt = '';
+      const info = document.createElement('div'); info.className = 'b-info';
+      const nm = document.createElement('strong'); nm.textContent = it.team;
+      const d1 = document.createElement('span'); d1.textContent = it.kit + ' · ' + it.size;
+      info.append(nm, d1);
+      if (it.pers) { const d2 = document.createElement('span'); d2.textContent = 'Name & number: ' + it.pers; info.append(d2); }
+      const ctl = document.createElement('div'); ctl.className = 'b-ctl';
+      const qty = document.createElement('div'); qty.className = 'qty small';
+      const minus = document.createElement('button'); minus.type = 'button'; minus.textContent = '−'; minus.onclick = () => changeQty(idx, -1);
+      const q = document.createElement('span'); q.textContent = it.qty;
+      const plus = document.createElement('button'); plus.type = 'button'; plus.textContent = '+'; plus.onclick = () => changeQty(idx, 1);
+      qty.append(minus, q, plus);
+      const price = document.createElement('strong'); price.textContent = money(PRICE * it.qty);
+      const rm = document.createElement('button'); rm.type = 'button'; rm.className = 'link-btn'; rm.textContent = 'Remove'; rm.onclick = () => { basket.splice(idx, 1); saveBasket(); renderBasket(); };
+      ctl.append(qty, price, rm);
+      row.append(img, info, ctl);
+      box.appendChild(row);
+    });
+    document.getElementById('basketTotal').textContent = money(count * PRICE);
+    form.style.display = 'block';
+  }
+  function changeQty(idx, d) {
+    basket[idx].qty = Math.max(1, Math.min(20, basket[idx].qty + d));
+    saveBasket(); renderBasket();
+  }
+  function openBasket() {
+    document.getElementById('basket').classList.add('open');
+    document.getElementById('basketOverlay').classList.add('show');
+    document.getElementById('basket').setAttribute('aria-hidden', 'false');
+  }
+  function closeBasket() {
+    document.getElementById('basket').classList.remove('open');
+    document.getElementById('basketOverlay').classList.remove('show');
+    document.getElementById('basket').setAttribute('aria-hidden', 'true');
+  }
+  document.getElementById('basketBtn').addEventListener('click', openBasket);
+  document.getElementById('basketClose').addEventListener('click', closeBasket);
+  document.getElementById('basketOverlay').addEventListener('click', closeBasket);
+  document.getElementById('clearBasket').addEventListener('click', () => {
+    if (confirm('Empty your basket?')) { basket = []; saveBasket(); renderBasket(); }
+  });
+
+  document.getElementById('checkoutForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!basket.length) return;
+    const total = basket.reduce((n, i) => n + i.qty, 0) * PRICE;
+    const lines = basket.map((it, i) =>
+      (i + 1) + '. ' + it.team + ' - ' + it.kit + ' - ' + it.size + ' - Qty ' + it.qty +
+      ' - Name & number: ' + (it.pers || 'none'));
+    const body =
+`New kit order
+
+Name: ${document.getElementById('co-name').value}
+Email: ${document.getElementById('co-email').value}
+Phone: ${document.getElementById('co-phone').value || '-'}
+
+ITEMS
+${lines.join('\n')}
+
+Kits total: ${money(total)} (excluding any delivery)
+Notes: ${document.getElementById('co-notes').value || '-'}`;
+    const subject = 'Kit order - ' + document.getElementById('co-name').value + ' (' + basket.reduce((n, i) => n + i.qty, 0) + ' kit' + (basket.reduce((n, i) => n + i.qty, 0) > 1 ? 's' : '') + ')';
+    window.location.href = `mailto:${ORDER_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+
+  // ---------- kit popup ----------
+  let currentTeam = '', currentImg = '';
+  function pmQty(d) {
+    const el = document.getElementById('pm-qty');
+    el.value = Math.max(1, Math.min(20, (parseInt(el.value, 10) || 1) + d));
+  }
   function openShirtModal(team, images) {
+    currentTeam = team;
+    const group = images.find((i) => i.label === 'Group') || images[0];
+    currentImg = group ? group.url.replace('=w800', '=w200') : '';
     document.getElementById('shirtModalTitle').textContent = team;
     const wrap = document.getElementById('shirtModalImages');
     wrap.innerHTML = '';
@@ -1765,21 +1945,120 @@ Notes: ${f.notes.value || '—'}`;
       }
       wrap.appendChild(box);
     });
-    document.getElementById('shirtModalKitType').value = '';
-    document.getElementById('shirtModalOrder').onclick = () => {
-      const kitType = document.getElementById('shirtModalKitType').value;
-      prefillOrder(team, kitType);
-      closeShirtModal();
-    };
+    const labels = images.map((i) => i.label);
+    const opts = ['Home', 'Away', 'Third'].filter((l) => labels.includes(l));
+    opts.push(opts.length ? 'Group Kit (any)' : 'As pictured');
+    const sel = document.getElementById('pm-kit');
+    sel.innerHTML = '<option value="">Select one</option>' + opts.map((o) => '<option>' + o + '</option>').join('');
+    document.getElementById('pm-size').value = '';
+    document.getElementById('pm-qty').value = 1;
+    document.getElementById('pm-pers').value = '';
+    document.getElementById('pmError').textContent = '';
     document.getElementById('shirtModal').classList.add('show');
   }
-
+  document.getElementById('pmAdd').addEventListener('click', () => {
+    const kit = document.getElementById('pm-kit').value;
+    const size = document.getElementById('pm-size').value;
+    const err = document.getElementById('pmError');
+    if (!kit) { err.textContent = 'Please choose which kit you want.'; return; }
+    if (!size) { err.textContent = 'Please choose a size.'; return; }
+    const qty = Math.max(1, Math.min(20, parseInt(document.getElementById('pm-qty').value, 10) || 1));
+    const pers = document.getElementById('pm-pers').value.trim();
+    const same = basket.find((i) => i.team === currentTeam && i.kit === kit && i.size === size && i.pers === pers);
+    if (same) same.qty = Math.min(20, same.qty + qty);
+    else basket.push({ team: currentTeam, kit, size, qty, pers, img: currentImg });
+    saveBasket(); renderBasket(); closeShirtModal();
+    toast('Added to basket ✓');
+  });
   function closeShirtModal() {
     document.getElementById('shirtModal').classList.remove('show');
   }
 
+  // ---------- menu drawer ----------
+  const menuDrawer = document.getElementById('menuDrawer'), menuOverlay = document.getElementById('menuOverlay');
+  function setMenu(open) { menuDrawer.classList.toggle('open', open); menuOverlay.classList.toggle('show', open); menuDrawer.setAttribute('aria-hidden', open ? 'false' : 'true'); }
+  document.getElementById('menuBtn').addEventListener('click', () => setMenu(true));
+  document.getElementById('menuClose').addEventListener('click', () => setMenu(false));
+  menuOverlay.addEventListener('click', () => setMenu(false));
+  menuDrawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+
+  // ---------- banner carousel ----------
+  (function () {
+    const slides = document.querySelectorAll('#slides .slide');
+    const dots = document.querySelectorAll('#dots button');
+    let cur = 0, timer;
+    function go(n) {
+      cur = (n + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle('active', i === cur));
+      dots.forEach((d, i) => d.classList.toggle('on', i === cur));
+    }
+    function start() { clearInterval(timer); timer = setInterval(() => go(cur + 1), 5500); }
+    dots.forEach((d, i) => d.addEventListener('click', () => { go(i); start(); }));
+    start();
+  })();
+
+  // ---------- league tabs + search ----------
+  (function () {
+    const tabs = Array.from(document.querySelectorAll('#leagueTabs a'));
+    const blocks = Array.from(document.querySelectorAll('#kits .league-block'));
+    const input = document.getElementById('teamSearch');
+    const noMatch = document.createElement('p');
+    noMatch.className = 'no-match'; noMatch.textContent = 'No teams match your search yet. Use "Request a kit" below and we\'ll try to get it.'; noMatch.style.display = 'none';
+    document.getElementById('leagueTabs').after(noMatch);
+    function showLeague(id) {
+      blocks.forEach((b) => { b.style.display = b.id === id ? '' : 'none'; });
+      tabs.forEach((t) => t.classList.toggle('active', t.getAttribute('href') === '#' + id));
+    }
+    tabs.forEach((t) => t.addEventListener('click', (e) => {
+      e.preventDefault(); input.value = ''; runSearch();
+      showLeague(t.getAttribute('href').slice(1));
+      t.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    }));
+    function runSearch() {
+      const q = input.value.trim().toLowerCase();
+      document.getElementById('leagueTabs').style.display = q ? 'none' : '';
+      if (!q) {
+        noMatch.style.display = 'none';
+        document.querySelectorAll('#kits .kit-card').forEach((c) => { c.style.display = ''; });
+        document.querySelectorAll('#kits .team-list, #kits .league-heading').forEach((c) => { c.style.display = ''; });
+        const active = tabs.find((t) => t.classList.contains('active'));
+        showLeague(active ? active.getAttribute('href').slice(1) : 'pl');
+        return;
+      }
+      let total = 0;
+      blocks.forEach((b) => {
+        let n = 0;
+        b.querySelectorAll('.kit-card').forEach((c) => {
+          const nm = (c.querySelector('.name') || {}).textContent || '';
+          const hit = !c.classList.contains('placeholder') && nm.toLowerCase().includes(q);
+          c.style.display = hit ? '' : 'none'; if (hit) n++;
+        });
+        b.querySelectorAll('.team-list').forEach((l) => { l.style.display = 'none'; });
+        b.style.display = n ? '' : 'none'; total += n;
+      });
+      noMatch.style.display = total ? 'none' : 'block';
+    }
+    input.addEventListener('input', runSearch);
+    document.getElementById('searchBtn').addEventListener('click', () => {
+      document.getElementById('kits').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => input.focus({ preventScroll: true }), 400);
+    });
+    // turn each card's "Order" link into "Add to basket" which opens the kit popup
+    document.querySelectorAll('#kits .kit-card').forEach((card) => {
+      const shirt = card.querySelector('.kit-shirt');
+      const link = card.querySelector('.order-link');
+      if (!shirt || !link || !shirt.getAttribute('onclick')) return;
+      link.textContent = 'Add to basket';
+      link.setAttribute('href', '#');
+      link.onclick = (e) => { e.preventDefault(); shirt.click(); };
+    });
+    const start = (location.hash || '').slice(1);
+    showLeague(blocks.some((b) => b.id === start) ? start : 'pl');
+  })();
+
+  renderBasket();
+
   function openSizeGuide() {
-    document.getElementById('shirtModal').classList.remove('show');
     document.getElementById('sizeGuideModal').classList.add('show');
   }
 

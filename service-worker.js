@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lk-kits-v1';
+const CACHE_NAME = 'lk-kits-v2';
 const ASSETS = [
   './',
   './index.html',
