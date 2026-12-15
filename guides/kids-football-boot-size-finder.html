@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kids' Football Boot Size Finder | Little Kickers IOM</title>
+<meta name="description" content="Measure your child's feet at home and use our junior football boot size finder to get an approximate UK starting size, with fitting advice for parents.">
+<style>
+:root{--green:#163B2D;--mid:#1F5B42;--cream:#F5F1E6;--amber:#E8871E;--ink:#14251d;--muted:#59675f;--line:#deded8}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 Inter,Arial,sans-serif}
+header{background:var(--green);color:#fff;padding:18px 22px}header a{color:#fff;text-decoration:none;font-weight:800}
+main{max-width:860px;margin:0 auto;padding:38px 22px 70px}.eyebrow{color:#a85d0c;font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(2.1rem,6vw,3.25rem);line-height:1.08;margin:.5rem 0 1rem}h2{font-size:1.45rem;line-height:1.2;margin:2rem 0 .7rem}
+.lede{font-size:1.1rem;color:var(--muted)}.panel{background:var(--cream);border-radius:12px;padding:22px;margin:26px 0}
+label{display:block;font-weight:800;margin:0 0 7px}input{font:inherit;padding:13px;border:1px solid #aeb8b0;border-radius:7px;width:100%;max-width:260px}
+button{font:inherit;font-weight:800;border:0;border-radius:999px;background:var(--green);color:#fff;padding:13px 22px;cursor:pointer;margin-top:14px}
+button:hover{background:var(--mid)}.result{display:none;background:#edf4ee;border:1px solid #c7d8ca;border-radius:10px;padding:18px;margin-top:18px}.result.show{display:block}.result strong.big{font-size:1.65rem;display:block;color:var(--green)}
+.small{font-size:.9rem;color:var(--muted)}.notice{border-left:4px solid var(--amber);background:#fbf8ef;padding:14px 17px;margin:22px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.step{border:1px solid var(--line);border-radius:10px;padding:16px}.step b{color:var(--green)}
+.table-wrap{overflow-x:auto;margin:16px 0}.size-table{border-collapse:collapse;width:100%;min-width:390px;font-size:.9rem}.size-table th{background:var(--green);color:white;text-align:left;padding:10px}.size-table td{padding:9px 10px;border-bottom:1px solid var(--line)}.size-table tr:nth-child(even){background:#f7f7f3}
+a{color:var(--mid)}footer{background:var(--green);color:#e8eee9;padding:22px;text-align:center}footer a{color:#fff}
+</style></head>
+<body><header><a href="/">← Little Kickers Football Kits</a></header>
+<main>
+<div class="eyebrow">Free parent tool</div>
+<h1>Kids' football boot size finder</h1>
+<p class="lede">Not sure what size boots to buy? Measure your child's feet at home and use this guide to find an approximate UK starting size. It takes a couple of minutes and can help you avoid ordering the wrong pair.</p>
+<div class="panel">
+<h2 style="margin-top:0">Find a starting size</h2>
+<label for="footLength">Longest foot measurement (cm)</label>
+<input id="footLength" type="number" min="14" max="27" step="0.1" placeholder="e.g. 19.4" inputmode="decimal">
+<div class="small">Measure both feet and enter the longer measurement. Use centimetres, to one decimal place.</div>
+<button type="button" id="findSize">Find approximate size</button>
+<div class="result" id="sizeResult" aria-live="polite"></div>
+</div>
+<h2>How to measure your child's feet</h2>
+<div class="steps">
+<div class="step"><b>1. Get ready</b><p>Put a sheet of paper on a hard floor against a wall. Have your child wear the football socks they normally play in.</p></div>
+<div class="step"><b>2. Stand up</b><p>Ask your child to stand on the paper with their heel lightly touching the wall and their weight evenly on both feet.</p></div>
+<div class="step"><b>3. Mark the longest toe</b><p>Mark the end of the longest toe. Measure from the wall/heel position to the mark in centimetres.</p></div>
+<div class="step"><b>4. Measure both feet</b><p>Repeat for the other foot. Use the longer measurement when checking a size chart.</p></div>
+</div>
+<div class="notice"><strong>Important:</strong> This is an approximate guide based on adidas' published children's shoe chart, not a universal football-boot conversion. Nike, Puma and other brands can size differently, and boot models can fit differently too. Always check the exact manufacturer's chart for the boot you're buying.</div>
+<h2>Adidas junior size reference</h2>
+<p>The table below shows selected UK junior sizes and the corresponding heel-to-toe foot lengths published by adidas. It is a reference only; use the size finder above for a starting point.</p>
+<div class="table-wrap"><table class="size-table"><thead><tr><th>Foot length</th><th>UK size</th><th>EU size</th></tr></thead><tbody>
+<tr><td>16.6 cm</td><td>10K</td><td>28</td></tr><tr><td>17.0 cm</td><td>10.5K</td><td>28.5</td></tr><tr><td>17.4 cm</td><td>11K</td><td>29</td></tr><tr><td>17.8 cm</td><td>11.5K</td><td>30</td></tr><tr><td>18.3 cm</td><td>12K</td><td>30.5</td></tr><tr><td>18.7 cm</td><td>12.5K</td><td>31</td></tr><tr><td>19.1 cm</td><td>13K</td><td>31.5</td></tr><tr><td>19.5 cm</td><td>13.5K</td><td>32</td></tr><tr><td>20.0 cm</td><td>1</td><td>33</td></tr><tr><td>20.4 cm</td><td>1.5</td><td>33.5</td></tr><tr><td>20.8 cm</td><td>2</td><td>34</td></tr><tr><td>21.2 cm</td><td>2.5</td><td>35</td></tr><tr><td>21.6 cm</td><td>3</td><td>35.5</td></tr><tr><td>22.1 cm</td><td>3.5</td><td>36</td></tr><tr><td>22.5 cm</td><td>4</td><td>36 2/3</td></tr><tr><td>22.9 cm</td><td>4.5</td><td>37 1/3</td></tr><tr><td>23.3 cm</td><td>5</td><td>38</td></tr><tr><td>23.8 cm</td><td>5.5</td><td>38 2/3</td></tr><tr><td>24.2 cm</td><td>6</td><td>39 1/3</td></tr><tr><td>24.6 cm</td><td>6.5</td><td>40</td></tr><tr><td>25.0 cm</td><td>7</td><td>40 2/3</td></tr>
+</tbody></table></div>
+<h2>Before you order</h2>
+<ul>
+<li>Try boots on with the socks your child wears for football.</li>
+<li>Check both feet; use the longer foot as your reference.</li>
+<li>The boot should feel secure around the heel and midfoot without pinching.</li>
+<li>Leave a little toe room, but avoid so much space that the foot slides around.</li>
+<li>If the measurement falls between chart sizes, compare the brand's advice and try the larger size where appropriate.</li>
+<li>Check the retailer's returns policy before ordering.</li>
+</ul>
+<p class="small">Sizing source: adidas UK, <a href="https://www.adidas.co.uk/help/size_charts/kids-shoes" target="_blank" rel="noopener">Kids' shoes size chart</a>. Nike also advises measuring both feet and sizing up when a measurement falls between sizes: <a href="https://www.nike.com/gb/size-fit/kids-footwear" target="_blank" rel="noopener">Nike kids' footwear size guide</a>.</p>
+<p><a href="kids-football-boots.html">Read our full guide to choosing football boots</a> · <a href="index.html">See all football gear guides</a></p>
+</main>
+<footer>© Little Kickers Football Kits · Isle of Man</footer>
+<script>
+const sizes=[
+[16.6,"10K","28"],[17.0,"10.5K","28.5"],[17.4,"11K","29"],[17.8,"11.5K","30"],[18.3,"12K","30.5"],[18.7,"12.5K","31"],[19.1,"13K","31.5"],[19.5,"13.5K","32"],[20.0,"1","33"],[20.4,"1.5","33.5"],[20.8,"2","34"],[21.2,"2.5","35"],[21.6,"3","35.5"],[22.1,"3.5","36"],[22.5,"4","36 2/3"],[22.9,"4.5","37 1/3"],[23.3,"5","38"],[23.8,"5.5","38 2/3"],[24.2,"6","39 1/3"],[24.6,"6.5","40"],[25.0,"7","40 2/3"]
+];
+document.getElementById("findSize").addEventListener("click",()=>{
+ const value=Number(document.getElementById("footLength").value);
+ const out=document.getElementById("sizeResult");
+ if(!Number.isFinite(value)||value<=0){out.innerHTML="<strong>Please enter a valid measurement in centimetres.</strong>";out.classList.add("show");return;}
+ if(value<16.6||value>25){out.innerHTML="<strong>This measurement is outside the junior size range shown here.</strong><p>Use the manufacturer's full size chart or ask a footwear retailer to measure your child's feet.</p>";out.classList.add("show");return;}
+ const match=sizes.find(s=>s[0]>=value)||sizes[sizes.length-1];
+ out.innerHTML='<strong class="big">Approximate adidas UK size: '+match[1]+'</strong><p>Corresponding adidas EU size: '+match[2]+'</p><p>Based on a '+match[0].toFixed(1)+' cm chart entry. This is a starting point, not a guaranteed fit. Check the exact boot model and try it on if possible.</p>';
+ out.classList.add("show");
+});
+</script>
+</body></html>
