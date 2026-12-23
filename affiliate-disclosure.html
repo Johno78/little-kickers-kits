@@ -1,1 +1,56 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Affiliate Disclosure | Little Kickers Football Kits</title><style>body{max-width:760px;margin:50px auto;padding:0 22px;font:16px/1.7 Arial,sans-serif;color:#14251d}a{color:#1f5b42}h1{line-height:1.15}</style></head><body><p><a href="/">← Little Kickers Football Kits</a></p><h1>Affiliate disclosure</h1><p>Little Kickers Football Kits may use affiliate links in some guides and recommendations. If you click an affiliate link and make a qualifying purchase, we may receive a commission. This does not increase the price you pay.</p><p>We aim to make recommendations that are relevant to the guide and useful to readers. Affiliate relationships do not guarantee that a product is suitable for your child. Always check product specifications, sizing, availability, delivery terms and the retailer's returns policy before buying.</p><p>As an Amazon Associate I earn from qualifying purchases.</p><p>Affiliate links will be identified in the relevant article or near the recommendation.</p></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Affiliate Disclosure | Little Kickers Football Kits</title><style>body{max-width:760px;margin:50px auto;padding:0 22px;font:16px/1.7 Arial,sans-serif;color:#14251d}a{color:#1f5b42}h1{line-height:1.15}</style></head><body><p><a href="/">← Little Kickers Football Kits</a></p><h1>Affiliate disclosure</h1><p>Little Kickers Football Kits may use affiliate links in some guides and recommendations. If you click an affiliate link and make a qualifying purchase, we may receive a commission. This does not increase the price you pay.</p><p>We aim to make recommendations that are relevant to the guide and useful to readers. Affiliate relationships do not guarantee that a product is suitable for your child. Always check product specifications, sizing, availability, delivery terms and the retailer's returns policy before buying.</p><p>As an Amazon Associate I earn from qualifying purchases.</p><p>Affiliate links will be identified in the relevant article or near the recommendation.</p>
+<!-- SNOW START: Christmas snow, shows 1 Dec to 6 Jan only. To remove, delete down to SNOW END -->
+<script>
+(function () {
+  function start() {
+    var d = new Date(), m = d.getMonth();
+    if (!(m === 11 || (m === 0 && d.getDate() <= 6))) return;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (document.getElementById('xmas-snow')) return;
+    var st = document.createElement('style');
+    st.textContent = '#xmas-snow{position:fixed!important;top:0;left:0;width:100%!important;height:100%!important;margin:0;padding:0;border:0;background:none;pointer-events:none!important;z-index:2147483647}@media print{#xmas-snow{display:none!important}}';
+    document.head.appendChild(st);
+    var c = document.createElement('canvas'), x = c.getContext('2d'), W, H, R;
+    c.id = 'xmas-snow';
+    c.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(c);
+    function size() {
+      R = Math.min(window.devicePixelRatio || 1, 2);
+      W = window.innerWidth; H = window.innerHeight;
+      c.width = W * R; c.height = H * R;
+    }
+    size();
+    window.addEventListener('resize', size);
+    var s = document.createElement('canvas'), g = s.getContext('2d');
+    s.width = s.height = 64;
+    g.translate(32, 32);
+    g.lineCap = 'round'; g.lineWidth = 4; g.strokeStyle = '#fff';
+    g.shadowColor = 'rgba(34,53,85,.85)'; g.shadowBlur = 5;
+    g.beginPath();
+    for (var a = 0; a < 6; a++) {
+      g.moveTo(0, 0); g.lineTo(0, -24);
+      g.moveTo(-7, -21); g.lineTo(0, -14); g.lineTo(7, -21);
+      g.rotate(Math.PI / 3);
+    }
+    g.stroke();
+    var f = [], n = W < 700 ? 25 : 60, last = 0;
+    for (var i = 0; i < n; i++) f.push({ x: Math.random() * W, y: Math.random() * H, s: 12 + Math.random() * 16, v: 25 + Math.random() * 50, p: Math.random() * 6.28 });
+    function draw(t) {
+      var k = Math.min((t - last) / 1000, 0.05); last = t;
+      x.setTransform(R, 0, 0, R, 0, 0);
+      x.clearRect(0, 0, W, H);
+      f.forEach(function (o) {
+        o.y += o.v * k; o.p += 0.6 * k; o.x += Math.sin(o.p) * 20 * k;
+        if (o.y > H + 30) { o.y = -30; o.x = Math.random() * W; }
+        x.drawImage(s, o.x, o.y, o.s, o.s);
+      });
+      requestAnimationFrame(draw);
+    }
+    requestAnimationFrame(draw);
+  }
+  if (document.body) start();
+  else document.addEventListener('DOMContentLoaded', start);
+})();
+</script>
+<!-- SNOW END -->
+</body></html>
